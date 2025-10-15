@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz Kontaktowy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        
+
+        }
+        h2 {
+            color: #990047;
+        }
+    
+        input[type="text"], input[type="email"], textarea {
+            width: 100%;
+            padding: 5px;
+            box-sizing: border-box;
+        }
+        textarea {
+            resize: vertical;
+        }
+        .buttons {
+            text-align: left;
+            padding-top: 10px;
+        }
+
+        div {
+            height: auto;
+            background-color: rgb(183, 134, 240);
+            border-radius:20px;
+            width:97%;
+            display:flex;
+            flex-direction:column;
+            justify-content: center;
+            align-items: center;
+            gap:5px;
+            padding:30px;
+
+
+        }
+        form{
+            width:300px;
+            max-width:50%;
+        }
+    </style>
+</head>
+<body>
+<div>
+    <h2>Kontakt</h2>
+
+    <form action="#" method="post">
+      
+            
+                <label for="imie">Imię:</label>
+                <input type="text" id="imie" name="imie" value="">
+            
+            
+                <label for="nazwisko">Nazwisko:</label>
+                <input type="text" id="nazwisko" name="nazwisko" value="">
+            
+            
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" value="">
+            
+            
+                <label for="zgłoszenie">Zgłoszenie:</label>
+                <textarea id="zgłoszenie" name="zgłoszenie" rows="10" cols="40"></textarea>
+            
+            
+                
+                
+                    <input type="checkbox" id="regulamin" name="regulamin" required>
+                    <label for="regulamin">Zapoznałem/am się z regulaminem</label>
+               
+          
+        
+                    <input type="reset" value="Resetuj">
+                    <input type="submit" value="Prześlij">
+             
+    
+    </form>
+</div>
+</body>
+</html>
